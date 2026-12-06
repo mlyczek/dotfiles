@@ -2,6 +2,7 @@
 image/jpeg=gwenview.desktop;
 application/vnd.openxmlformats-officedocument.wordprocessingml.document=onlyoffice-desktopeditors.desktop;
 application/pdf=okularApplication_pdf.desktop;
+application/vnd.oasis.opendocument.text=libreoffice-writer.desktop;
 
 [Default Applications]
 image/jpeg=gwenview.desktop;
@@ -15,3 +16,4 @@ x-scheme-handler/http=vivaldi-stable.desktop
 x-scheme-handler/https=vivaldi-stable.desktop
 x-scheme-handler/about=vivaldi-stable.desktop
 x-scheme-handler/unknown=vivaldi-stable.desktop
+application/vnd.oasis.opendocument.text=libreoffice-writer.desktop
