@@ -56,3 +56,11 @@ npm config set prefix '~/.local'
 ```
 
 And then making sure that `~/.local/bin` is added to PATH
+
+## Keyring
+
+The idea right now is to use KeePassXC as keyring, specifically as the Secret Service provider.
+
+This function needs to be enable in the KeePassXC configuration and we have a dedicated database for that.
+
+In order for applications requiring keyring to run KeePassXC if it is not yet running, the files in `local/share/dbus-1/services` need to be symlinked into `~/.local/share/dbus-1/services`.
