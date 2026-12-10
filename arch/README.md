@@ -4,6 +4,10 @@ This directory contains dotfiles, scripts ans all useful information from the fi
 
 # Important things configured
 
+## Pacman
+
+In order to enable showing the old/new versions when doing upgrade or install, uncomment the `VerbosePkgLists` line in the `/etc/pacman.conf` file.
+
 ## Printing
 
 Used the documentation on https://wiki.archlinux.org/title/CUPS.
@@ -23,6 +27,16 @@ In order for the Avahi Daemon to work across reboot, the `avahi-daemon.service` 
 
 ```bash
 systemctl enable avahi-daemon.service
+```
+
+## Scanning
+
+Used documentation on https://wiki.archlinux.org/title/SANE and especially on https://wiki.archlinux.org/title/SANE/Scanner-specific_problems#Brother
+
+After installing `brscan4` AUR package, it is required to run the following command:
+
+```bash
+sudo brsaneconfig4 -a name=DCP-L3550CDW model=DCP-L3550CDW ip=192.168.0.16
 ```
 
 ## Notifications
