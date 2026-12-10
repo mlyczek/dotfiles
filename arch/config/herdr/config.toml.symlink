@@ -1,0 +1,15 @@
+onboarding = false
+
+[ui]
+status_indicators = "symbols"
+
+[ui.toast]
+delivery = "system"
+
+[keys]
+focus_pane_left = "alt+h"
+focus_pane_right = "alt+l"
+focus_pane_up = "alt+k"
+focus_pane_down = "alt+j"
+
+split_vertical = "prefix+|"
